@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Index</title>
+</head>
+<body>
+    <h1>App Inventario de Productos</h1>
+    <header>
+        <button type="button" id="listar-productos" onClick="listarProductos()">Listar Productos</button>
+        <label for="ingresar-id">Ingresar Id</label>
+        <input type="text" id="ingresar-id">
+        <button type="button" id="buscar-por-id" onClick="buscarPorId()">Buscar por Id</button>
+        <button type="button" id="buscar-por-nombre" onClick="">Buscar por Nombre</button>
+        <button type="button" id="ingresar-producto" onClick="">Ingresar Producto</button>
+        <button type="button" id="modificar-producto" onClick="">Modificar Producto</button>
+        <button type="button" id="limpiar-tabla" onClick="limpiarTabla()">Limpiar Tabla</button>
+    </header>
+    <div>
+        <table>
+            <thead>
+                <th>Id</th>
+                <th>Nombre</th>
+                <th>Marca</th>
+                <th>Categoria</th>
+                <th>Precio</th>
+            </thead>
+            <tbody id="tabla">
+            </tbody>
+        </table>
+    </div>
+
+    <script src="funciones.js"></script>
+</body>
+</html>

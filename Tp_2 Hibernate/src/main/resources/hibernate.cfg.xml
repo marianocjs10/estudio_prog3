@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://hibernate.sourceforge.net/hibernate-configuration-3.0.dtd">
+<hibernate-configuration>
+    <session-factory>
+        <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+        <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/EstudioParcial</property>
+        <property name="hibernate.connection.username">root</property>
+
+        <property name="hibernate.dialect">org.hibernate.dialect.MySQLDialect</property>
+        <property name="hibernate.hbm2ddl.auto">update</property>
+        <property name="hibernate.show_sql">true</property>
+
+        <mapping class="org.example.entidades.Domicilio"/>
+        <mapping class="org.example.entidades.DetalleHistoriaClinica"/>
+        <mapping class="org.example.entidades.Empleado"/>
+        <mapping class="org.example.entidades.Especialidad"/>
+        <mapping class="org.example.entidades.HistoriaClinica"/>
+        <mapping class="org.example.entidades.Medico"/>
+        <mapping class="org.example.entidades.Paciente"/>
+        <mapping class="org.example.entidades.Persona"/>
+        <mapping class="org.example.entidades.Turno"/>
+    </session-factory>
+</hibernate-configuration>
